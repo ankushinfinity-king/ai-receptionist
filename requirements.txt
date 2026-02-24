@@ -1,0 +1,9 @@
+livekit-agents>=0.8.0
+livekit-plugins-openai>=0.7.0
+livekit-plugins-deepgram>=0.6.0
+livekit-plugins-silero>=0.6.0
+livekit-plugins-cartesia>=0.6.0
+mistralai>=0.4.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+structlog>=24.1.0
